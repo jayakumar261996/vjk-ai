@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Local data
+database/
+logs/
+knowledge/
+workspace/
+
+# AI model weights
+*.gguf
+*.safetensors
+*.pt
+*.pth
+
+# Frontend
+node_modules/
+.next/
+dist/
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
