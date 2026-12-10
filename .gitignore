@@ -26,11 +26,26 @@ build/
 dist/
 *.egg-info/
 
-# Generated SQLite databases and journal files
+# Generated local data and SQLite files
 data/*.db
 data/*.db-*
+database/
+logs/
+knowledge/
+workspace/
+
+# AI model weights
+*.gguf
+*.safetensors
+*.pt
+*.pth
+
+# Frontend dependencies and build output
+node_modules/
+.next/
 
 # Editor and operating-system files
 .idea/
+.vscode/
 .DS_Store
 Thumbs.db
