@@ -1,0 +1,1 @@
+"""VJK AI tests."""

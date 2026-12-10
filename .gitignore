@@ -1,0 +1,36 @@
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, coverage, and type-checker caches
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Generated SQLite databases and journal files
+data/*.db
+data/*.db-*
+
+# Editor and operating-system files
+.idea/
+.DS_Store
+Thumbs.db
